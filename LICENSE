@@ -1,0 +1,57 @@
+# 双重许可说明 / Dual License
+
+本仓库中的**美术/指针资产**与**代码/工具脚本**采用不同的开源与非商用许可协议，请在使用、修改或转载时分别遵守：
+
+1. **像素指针美术、动画帧、`.ani` / `.ase` 工程、封面与展示视觉资产**  
+   适用 **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)**  
+   （署名 — 非商业性使用 — 相同方式共享 4.0 国际）
+   - 允许：免费下载、个人使用、学习研究、非商业二次创作与分享（须保留原作者署名与本协议链接）。
+   - 禁止：**任何形式的商业用途**（包括但不限于收费打包售卖、付费下载、引流变现店铺上架等）。
+   - 相同方式共享：基于本美术资产修改或衍生的作品，须以相同协议公开分享。
+   - 协议全文：https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans
+
+2. **代码、构建脚本与 Windhawk Mod 源码**  
+   包括 `project/shared/`、`project/scripts/`、`project/installer/`、`project/windhawk/`、`project_deepseek/scripts/`、`showcase/audio/*.py` 及 `showcase/remotion-studio/src/`。  
+   适用 **MIT License**（见下方英文全文）。
+
+> 角色原型致谢：Gemini 娘 / DeepSeek 娘人设参考自开源项目 `lmy414/ai-chan-sheets`；  
+> 第三方组件致谢：Windhawk（https://windhawk.net/）、ToastyX SoftCursor（zlib License）、Fusion Pixel Font（SIL OFL 1.1）。
+
+---
+
+## Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (Summary)
+
+You are free to:
+- **Share** — copy and redistribute the artwork/cursor assets in any medium or format.
+- **Adapt** — remix, transform, and build upon the artwork/cursor assets.
+
+Under the following terms:
+- **Attribution** — You must give appropriate credit, provide a link to the license, and indicate if changes were made.
+- **NonCommercial** — You may not use the material for commercial purposes.
+- **ShareAlike** — If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original.
+
+Full legal code: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+---
+
+## MIT License (For Code, Scripts, and Windhawk Mod)
+
+Copyright (c) 2026 Contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

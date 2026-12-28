@@ -1,0 +1,6 @@
+@echo off
+if not exist "%~dp0assets\installer_ui.ps1" (
+    powershell.exe -NoProfile -WindowStyle Hidden -EncodedCommand QQBkAGQALQBUAHkAcABlACAALQBBAHMAcwBlAG0AYgBsAHkATgBhAG0AZQAgAFMAeQBzAHQAZQBtAC4AVwBpAG4AZABvAHcAcwAuAEYAbwByAG0AcwA7ACAAWwBTAHkAcwB0AGUAbQAuAFcAaQBuAGQAbwB3AHMALgBGAG8AcgBtAHMALgBNAGUAcwBzAGEAZwBlAEIAbwB4AF0AOgA6AFMAaABvAHcAKAAiAPeLSFHzUy6V44mLUyl/dGUqTotTKX8FUwz/jVHMU/tRDDDMU/tRiVvFiF8ARwBlAG0AaQBuAGkAK3MrcwdjiJQuAGIAYQB0AA0wAf8iACwAIAAiAPeLSFHjiYtTi1MpfwVTIgAsACAAIgBPAEsAIgAsACAAIgBXAGEAcgBuAGkAbgBnACIAKQAgAHwAIABPAHUAdAAtAE4AdQBsAGwA
+    exit /b 1
+)
+powershell.exe -NoProfile -ExecutionPolicy Bypass -STA -WindowStyle Hidden -File "%~dp0assets\installer_ui.ps1"

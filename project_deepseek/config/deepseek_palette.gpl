@@ -1,0 +1,28 @@
+GIMP Palette
+Name: DeepSeek-chan Whale Maid
+Columns: 8
+#
+ 18  20  36 OutlineDeepNavy
+ 30  38  74 NavyRibbonDark
+ 52  68 122 NavyRibbonMid
+ 76 104 168 FinHighlight
+ 36  62 122 HairShadow
+ 58 102 184 HairMid
+ 96 148 232 HairHighlight
+126 218 252 IceCyanMid
+178 242 255 IceCyanLight
+255 255 255 PureWhite
+210 222 242 LaceShadow
+ 88 184 232 EarBowBlue
+ 46 123 181 EarBowDark
+ 26  52 120 EyeDeepBlue
+ 54 120 223 EyeSapphire
+126 228 255 EyeIceGlow
+255 236 224 SkinBase
+242 206 192 SkinShadow
+255 182 196 BlushPink
+212 122 132 MouthSoft
+242 204 114 GoldTrim
+196 144  56 GoldShadow
+255  92 128 AlertRed
+204  46  82 AlertRedDark

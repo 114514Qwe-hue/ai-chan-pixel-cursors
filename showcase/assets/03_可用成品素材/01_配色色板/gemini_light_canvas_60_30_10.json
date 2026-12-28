@@ -1,0 +1,99 @@
+{
+  "name": "Gemini-chan Light Canvas Color System (60-30-10)",
+  "source": "01_浅色配色规范色卡_60-30-10.jpg",
+  "groups": {
+    "canvas_60": {
+      "label": "60% Light Canvas & Paper",
+      "colors": [
+        {
+          "token": "base-canvas",
+          "name": "Lavender White",
+          "hex": "#F5F4FB",
+          "role": "BASE CANVAS"
+        },
+        {
+          "token": "secondary-surface",
+          "name": "Soft Periwinkle",
+          "hex": "#E1E0F2",
+          "role": "SECONDARY SURFACE"
+        },
+        {
+          "token": "card-highlight",
+          "name": "Pure White",
+          "hex": "#FFFFFF",
+          "role": "CARD / HIGHLIGHT"
+        },
+        {
+          "token": "border-grid",
+          "name": "Muted Lilac",
+          "hex": "#D4D6EE",
+          "role": "BORDER / GRID"
+        }
+      ]
+    },
+    "structure_30": {
+      "label": "30% Ink & Brand Structure",
+      "colors": [
+        {
+          "token": "primary-ink",
+          "name": "Navy Black",
+          "hex": "#120E1A",
+          "role": "PRIMARY INK / TEXT"
+        },
+        {
+          "token": "deep-indigo",
+          "name": "Deep Indigo",
+          "hex": "#2C2A5C",
+          "role": "HEADING / BRAND TONE"
+        },
+        {
+          "token": "medium-periwinkle",
+          "name": "Medium Periwinkle",
+          "hex": "#5C5CC6",
+          "role": "BRAND INTERACTION"
+        },
+        {
+          "token": "light-indigo",
+          "name": "Light Indigo",
+          "hex": "#7C84F0",
+          "role": "UI ACCENTS & STATES"
+        }
+      ]
+    },
+    "accents_10": {
+      "label": "10% Crystal & Accessory Accents",
+      "colors": [
+        {
+          "token": "accent-cyan",
+          "name": "Crystal Cyan",
+          "hex": "#80E0FF",
+          "role": "ACCENT 01"
+        },
+        {
+          "token": "accent-sky",
+          "name": "Sky Blue",
+          "hex": "#5698FF",
+          "role": "ACCENT 02"
+        },
+        {
+          "token": "accent-orchid",
+          "name": "Vibrant Orchid",
+          "hex": "#E27EFF",
+          "role": "ACCENT 03"
+        },
+        {
+          "token": "accent-gold",
+          "name": "Solar Gold",
+          "hex": "#FCDA78",
+          "role": "ACCENT 04"
+        },
+        {
+          "token": "accent-pink",
+          "name": "Cherry Pink",
+          "hex": "#FF5CA8",
+          "role": "ACCENT 05"
+        }
+      ]
+    }
+  }
+}

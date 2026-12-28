@@ -1,0 +1,36 @@
+GIMP Palette
+Name: GeminiChan_Master
+Columns: 8
+#
+  0   0   0 Outline_Black
+255 255 255 Pure_White
+235 240 255 Hair_Specular
+200 214 255 Hair_Highlight
+152 166 242 Hair_Base_Blue
+123 136 216 Hair_Mid_Shadow
+ 98 104 184 Hair_Deep_Shadow
+ 53  55 102 Headband_Mid
+ 37  38  74 Headband_Dark
+210 160 255 Hair_PinkPurple_Light
+180 122 240 Hair_PinkPurple_Mid
+140  86 204 Hair_PinkPurple_Dark
+252 228 236 Ear_Fluff_Soft
+247 180 198 Ear_Pink_Light
+229 142 166 Ear_Pink_Shadow
+253 228 212 Skin_Light
+246 204 186 Skin_Shadow
+244 184 190 Blush_Soft
+234 150 164 Mouth_Pink
+228  58 128 Eye_Magenta_Bright
+168  28  88 Eye_Magenta_Dark
+248 202  58 Eye_Gold_Bright
+204 134  28 Eye_Gold_Dark
+118 188 255 Star_Cyan
+168 200 255 Star_IceBlue
+212 140 255 Star_PinkPurple
+158 132 255 Star_Violet
+248 216 102 Gold_Bright
+221 168  56 Gold_Mid
+181 124  36 Gold_Dark
+244 246 255 Chest_White
+212 220 240 Chest_Shadow

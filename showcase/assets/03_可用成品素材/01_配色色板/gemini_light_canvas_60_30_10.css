@@ -1,0 +1,19 @@
+/* Gemini-chan Light Canvas Color System (60-30-10) */
+:root {
+  /* 60% Light Canvas & Paper */
+  --gc-base-canvas: #F5F4FB; /* Lavender White */
+  --gc-secondary-surface: #E1E0F2; /* Soft Periwinkle */
+  --gc-card-highlight: #FFFFFF; /* Pure White */
+  --gc-border-grid: #D4D6EE; /* Muted Lilac */
+  /* 30% Ink & Brand Structure */
+  --gc-primary-ink: #120E1A; /* Navy Black */
+  --gc-deep-indigo: #2C2A5C; /* Deep Indigo */
+  --gc-medium-periwinkle: #5C5CC6; /* Medium Periwinkle */
+  --gc-light-indigo: #7C84F0; /* Light Indigo */
+  /* 10% Crystal & Accessory Accents */
+  --gc-accent-cyan: #80E0FF; /* Crystal Cyan */
+  --gc-accent-sky: #5698FF; /* Sky Blue */
+  --gc-accent-orchid: #E27EFF; /* Vibrant Orchid */
+  --gc-accent-gold: #FCDA78; /* Solar Gold */
+  --gc-accent-pink: #FF5CA8; /* Cherry Pink */
+}

@@ -1,0 +1,49 @@
+# ============================================================
+# AI 娘动态像素鼠标指针 · 开源仓库忽略清单
+# 原则：仅保留源码、工程文件、核心成品与文档；
+#       排除可重建的构建缓存、大体积本地视频/压缩包、
+#       便携工具与本地运营/归档文件。
+# ============================================================
+
+# Python / 系统 / 编辑器缓存
+__pycache__/
+*.py[cod]
+*.pyo
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.log
+
+# Node / Remotion 构建产物与依赖
+**/node_modules/
+showcase/remotion-studio/out/
+showcase/remotion-studio/public/
+
+# 大体积本地成片与未压缩音频母带（可由脚本重建 / 通过 Release 发布）
+showcase/*.mp4
+showcase/*.webm
+showcase/*.mov
+showcase/audio/*.wav
+showcase/audio/*.mp3
+showcase/B站发布文案包.md
+showcase/archive_早期暗色原型/
+showcase/assets/02_前期概念参考/
+
+# 本地发布打包、历史归档与第三方离线安装包
+archive/
+release/
+*.zip
+*.7z
+windhawk_setup_offline.exe
+
+# 本地便携工具、第三方官方设定原图与参考草稿
+tools/
+reference/
+
+# 本地工作交接文档（协作规范保留 AGENTS.md）
+HANDOFF.md
+
+# 临时渲染产物
+_tmp_*
+*.bak

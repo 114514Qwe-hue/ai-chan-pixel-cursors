@@ -1,0 +1,19 @@
+{
+  "Normal": [32, 32],
+  "Help": [32, 32],
+  "Working": [32, 32],
+  "Busy": [32, 32],
+  "Precision": [32, 32],
+  "Text": [32, 32],
+  "Handwriting": [32, 32],
+  "Unavailable": [32, 32],
+  "Vertical": [32, 32],
+  "Horizontal": [32, 32],
+  "Diagonal1": [32, 32],
+  "Diagonal2": [32, 32],
+  "Move": [32, 32],
+  "Alternate": [32, 32],
+  "Link": [32, 32],
+  "Person": [32, 32],
+  "Pin": [32, 32]
+}
