@@ -106,7 +106,7 @@ python project/windhawk/build_and_install_mod.py
 - 详情见 [LICENSE](LICENSE)。
 
 致谢：
-- 角色人设原作：**zipzippipe**（设定集整理参考：[lmy414/ai-chan-sheets](https://github.com/lmy414/ai-chan-sheets)）
+- 角色人设原作：[**zipzippipe**](https://space.bilibili.com/4168597)（设定集整理参考：[lmy414/ai-chan-sheets](https://github.com/lmy414/ai-chan-sheets)）
 - 扩展光标运行时：[Windhawk](https://windhawk.net/)
 - HDR 软件光标修复原理参考：ToastyX SoftCursor（zlib License）
 - 展示片像素字体：[Fusion Pixel Font](https://github.com/TakWolf/fusion-pixel-font)（SIL OFL 1.1）
