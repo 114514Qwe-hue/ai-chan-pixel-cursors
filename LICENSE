@@ -14,7 +14,7 @@
    包括 `project/shared/`、`project/scripts/`、`project/installer/`、`project/windhawk/`、`project_deepseek/scripts/`、`showcase/audio/*.py` 及 `showcase/remotion-studio/src/`。  
    适用 **MIT License**（见下方英文全文）。
 
-> 角色原型致谢：Gemini 娘 / DeepSeek 娘人设参考自开源项目 `lmy414/ai-chan-sheets`；  
+> 角色原型致谢：Gemini 娘 / DeepSeek 娘人设原作者为 **zipzippipe**（设定集整理参考自 `lmy414/ai-chan-sheets`）；  
 > 第三方组件致谢：Windhawk（https://windhawk.net/）、ToastyX SoftCursor（zlib License）、Fusion Pixel Font（SIL OFL 1.1）。
 
 ---

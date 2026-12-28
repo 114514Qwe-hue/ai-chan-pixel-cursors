@@ -23,4 +23,5 @@ Windows 系统原生只开放 17 个指针槽位。剩余 15 件扩展形态通�
 
 三、开源与致谢
 - 本套 32 件像素鼠标指针与 Windhawk Mod 代码完全免费开源。
+- 角色人设原作者：zipzippipe（设定集整理参考：https://github.com/lmy414/ai-chan-sheets）。
 - HDR 软件光标修复原理参考自 ToastyX 的开源项目 SoftCursor（zlib License）。
